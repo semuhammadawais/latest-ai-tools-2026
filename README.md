@@ -36,6 +36,7 @@ A curated list of the best free AI tools and resources 2026
 - [Runway](https://runwayml.com) - AI video generation
 - [Synthesia](https://synthesia.io) - AI avatar videos
 - [Pictory](https://pictory.ai) - AI video creation
+- [videos.social](https://videos.social/?utm_source=semuhammadawais-latest-ai-tools-2026&utm_medium=directory&utm_campaign=listing-wave-d) - Turn blogs, PDFs, and prompts into editable faceless videos
 
 ---
 
